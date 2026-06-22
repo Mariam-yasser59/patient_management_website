@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>إدارة المرضى | المرضى</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body data-page="patients">
+    <div class="app-layout">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="index.html"><span class="brand-icon">+</span><span><strong>إدارة المرضى</strong><small>نظام العيادة الطبي</small></span></a>
+        <nav class="nav-links" aria-label="القائمة الرئيسية">
+          <a href="index.html">الرئيسية</a>
+          <a class="active" href="patients.html">المرضى</a>
+          <a href="search.html">البحث</a>
+          <a href="appointments.html">المواعيد</a>
+          <a href="doctors.html">الأطباء</a>
+          <a href="records.html">السجلات الطبية</a>
+          <a href="reports.html">التقارير</a>
+          <a href="login.html">تسجيل الدخول</a>
+        </nav>
+      </aside>
+
+      <div class="content-area">
+        <header class="topbar">
+          <button class="menu-toggle" type="button" data-toggle-sidebar aria-label="فتح القائمة">☰</button>
+          <div><p>إدارة السجلات</p><h1>إدارة بيانات المرضى</h1></div>
+          <div class="topbar-buttons">
+            <button class="btn btn-soft" type="button" id="importBtn">استيراد البيانات</button>
+            <button class="btn btn-primary" type="button" id="exportBtn">تصدير البيانات</button>
+          </div>
+        </header>
+
+        <main class="page-content">
+          <section class="patient-workspace">
+            <article class="card form-card">
+              <div class="section-title">
+                <h2 id="formTitle">إضافة مريض جديد</h2>
+                <button class="link-button" type="button" id="resetFormBtn">تفريغ النموذج</button>
+              </div>
+              <form id="patientForm" class="patient-form">
+                <input type="hidden" id="patientId">
+                <label>اسم المريض<input id="patientName" type="text" placeholder="اسم المريض" required></label>
+                <label>رقم تليفون المريض<input id="patientPhone" type="tel" placeholder="01000000000" required></label>
+                <label>تاريخ الميلاد<input id="patientDob" type="date" required></label>
+                <label>النوع<select id="patientGender" required><option value="">اختر النوع</option><option>ذكر</option><option>أنثى</option></select></label>
+                <label class="full">العنوان<input id="patientAddress" type="text" placeholder="العنوان"></label>
+                <label class="full">ملاحظات طبية<textarea id="patientNotes" rows="4" placeholder="حساسية، أمراض مزمنة، أدوية..."></textarea></label>
+                <button class="btn btn-primary full" type="submit">حفظ البيانات</button>
+              </form>
+            </article>
+
+            <article class="card" id="search">
+              <div class="section-title">
+                <h2>البحث</h2>
+                <span id="patientsCountLabel">0 مريض</span>
+              </div>
+              <label class="search-box">
+                <span>🔍</span>
+                <input id="patientSearch" type="search" placeholder="ابحث بالاسم أو الرقم...">
+              </label>
+              <div class="table-wrap">
+                <table class="patients-table">
+                  <thead>
+                    <tr>
+                      <th>المريض</th>
+                      <th>الهاتف</th>
+                      <th>العمر</th>
+                      <th>آخر زيارة</th>
+                      <th>إجراءات</th>
+                    </tr>
+                  </thead>
+                  <tbody id="patientsTableBody"></tbody>
+                </table>
+              </div>
+              <div class="patient-cards" id="patientCards"></div>
+            </article>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <input id="importFile" type="file" accept=".xlsx,.xls,.csv" hidden>
+    <dialog class="details-dialog" id="patientDialog">
+      <div class="dialog-head">
+        <h2>تفاصيل المريض</h2>
+        <button type="button" data-close-dialog aria-label="إغلاق">×</button>
+      </div>
+      <div id="patientDetails"></div>
+    </dialog>
+
+    <script src="js/xlsx.full.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

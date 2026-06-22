@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>إدارة المرضى | التقارير</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body data-page="reports">
+    <div class="app-layout">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="index.html"><span class="brand-icon">+</span><span><strong>إدارة المرضى</strong><small>نظام العيادة الطبي</small></span></a>
+        <nav class="nav-links"><a href="index.html">الرئيسية</a><a href="patients.html">المرضى</a><a href="search.html">البحث</a><a href="appointments.html">المواعيد</a><a href="doctors.html">الأطباء</a><a href="records.html">السجلات الطبية</a><a class="active" href="reports.html">التقارير</a><a href="login.html">تسجيل الدخول</a></nav>
+      </aside>
+      <div class="content-area">
+        <header class="topbar"><button class="menu-toggle" type="button" data-toggle-sidebar aria-label="فتح القائمة">☰</button><div><p>التحليلات</p><h1>التقارير والسجلات الطبية</h1></div></header>
+        <main class="page-content">
+          <section class="stats-grid">
+            <article class="stat-card"><span>👥</span><p>المرضى</p><strong data-report="patients">0</strong></article>
+            <article class="stat-card"><span>📅</span><p>المواعيد</p><strong data-report="appointments">0</strong></article>
+            <article class="stat-card"><span>🩺</span><p>الأطباء</p><strong data-report="doctors">0</strong></article>
+            <article class="stat-card"><span>📁</span><p>ملفات طبية</p><strong data-report="records">0</strong></article>
+          </section>
+          <section class="dashboard-grid">
+            <article class="card"><div class="section-title"><h2>توزيع المرضى حسب النوع</h2></div><div id="genderReport" class="report-bars"></div></article>
+            <article class="card"><div class="section-title"><h2>آخر السجلات الطبية</h2></div><div id="recordsList" class="mini-list"></div></article>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

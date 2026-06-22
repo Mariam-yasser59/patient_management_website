@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>إدارة المرضى | لوحة التحكم</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body data-page="dashboard">
+    <div class="app-layout">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="index.html" aria-label="إدارة المرضى">
+          <span class="brand-icon">+</span>
+          <span>
+            <strong>إدارة المرضى</strong>
+            <small>نظام العيادة الطبي</small>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="القائمة الرئيسية">
+          <a class="active" href="index.html">الرئيسية</a>
+          <a href="patients.html">المرضى</a>
+          <a href="search.html">البحث</a>
+          <a href="appointments.html">المواعيد</a>
+          <a href="doctors.html">الأطباء</a>
+          <a href="records.html">السجلات الطبية</a>
+          <a href="reports.html">التقارير</a>
+          <a href="login.html">تسجيل الدخول</a>
+        </nav>
+      </aside>
+
+      <div class="content-area">
+        <header class="topbar">
+          <button class="menu-toggle" type="button" data-toggle-sidebar aria-label="فتح القائمة">☰</button>
+          <div>
+            <p>لوحة التحكم</p>
+            <h1>إدارة بيانات المرضى</h1>
+          </div>
+          <a class="topbar-action" href="patients.html">إضافة مريض</a>
+        </header>
+
+        <main class="page-content">
+          <section class="hero-panel">
+            <div>
+              <span class="eyebrow">Patient Management System</span>
+              <h2>نظام عربي متكامل لإدارة بيانات المرضى داخل العيادة</h2>
+              <p>أضف بيانات المريض، ابحث بالاسم أو رقم الهاتف، راجع السجلات، وتابع المواعيد والتقارير من واجهة واحدة واضحة.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="patients.html">إدارة المرضى</a>
+                <a class="btn btn-soft" href="appointments.html">عرض المواعيد</a>
+              </div>
+            </div>
+            <div class="hero-card" aria-label="ملخص اليوم">
+              <span class="hero-icon">♡</span>
+              <strong id="heroPatientsCount">0</strong>
+              <small>مريض مسجل</small>
+            </div>
+          </section>
+
+          <section class="stats-grid" aria-label="إحصائيات النظام">
+            <article class="stat-card">
+              <span>👥</span>
+              <p>إجمالي المرضى</p>
+              <strong data-stat="patients">0</strong>
+            </article>
+            <article class="stat-card">
+              <span>📅</span>
+              <p>مواعيد اليوم</p>
+              <strong data-stat="appointments">0</strong>
+            </article>
+            <article class="stat-card">
+              <span>🩺</span>
+              <p>الأطباء</p>
+              <strong data-stat="doctors">0</strong>
+            </article>
+            <article class="stat-card">
+              <span>📄</span>
+              <p>سجلات طبية</p>
+              <strong data-stat="records">0</strong>
+            </article>
+          </section>
+
+          <section class="dashboard-grid">
+            <article class="card">
+              <div class="section-title">
+                <h2>البحث السريع</h2>
+                <a href="search.html">بحث متقدم</a>
+              </div>
+              <label class="search-box">
+                <span>🔍</span>
+                <input id="dashboardSearch" type="search" placeholder="ابحث بالاسم أو الرقم...">
+              </label>
+              <div class="mini-list" id="dashboardSearchResults"></div>
+            </article>
+
+            <article class="card">
+              <div class="section-title">
+                <h2>آخر المرضى المسجلين</h2>
+                <a href="patients.html">عرض الكل</a>
+              </div>
+              <div class="mini-list" id="recentPatients"></div>
+            </article>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

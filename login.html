@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>إدارة المرضى | تسجيل الدخول</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body data-page="login" class="login-body">
+    <main class="login-shell">
+      <section class="login-panel">
+        <a class="brand login-brand" href="index.html"><span class="brand-icon">+</span><span><strong>إدارة المرضى</strong><small>Patient Management System</small></span></a>
+        <h1>تسجيل الدخول</h1>
+        <p>ادخل بياناتك للوصول إلى لوحة إدارة العيادة.</p>
+        <form id="loginForm" class="login-form">
+          <label>البريد الإلكتروني<input type="email" id="loginEmail" placeholder="admin@clinic.com" required></label>
+          <label>كلمة المرور<input type="password" id="loginPassword" placeholder="••••••••" required></label>
+          <button class="btn btn-primary" type="submit">دخول</button>
+          <span id="loginMessage" class="form-message"></span>
+        </form>
+        <a class="back-link" href="index.html">العودة إلى لوحة التحكم</a>
+      </section>
+    </main>
+    <script src="js/main.js"></script>
+  </body>
+</html>

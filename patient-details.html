@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>إدارة المرضى | تفاصيل المريض</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body data-page="patient-details">
+    <div class="app-layout">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="index.html"><span class="brand-icon">+</span><span><strong>إدارة المرضى</strong><small>نظام العيادة الطبي</small></span></a>
+        <nav class="nav-links"><a href="index.html">الرئيسية</a><a href="patients.html">المرضى</a><a href="search.html">البحث</a><a href="appointments.html">المواعيد</a><a href="doctors.html">الأطباء</a><a href="records.html">السجلات الطبية</a><a href="reports.html">التقارير</a><a href="login.html">تسجيل الدخول</a></nav>
+      </aside>
+      <div class="content-area">
+        <header class="topbar"><button class="menu-toggle" type="button" data-toggle-sidebar aria-label="فتح القائمة">☰</button><div><p>ملف المريض</p><h1>تفاصيل المريض</h1></div><a class="topbar-action" href="patients.html">العودة للمرضى</a></header>
+        <main class="page-content">
+          <section class="card">
+            <div class="section-title"><h2>بيانات المريض</h2></div>
+            <div id="detailsPageContent"></div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

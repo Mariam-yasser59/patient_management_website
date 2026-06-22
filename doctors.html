@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>إدارة المرضى | الأطباء</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body data-page="doctors">
+    <div class="app-layout">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="index.html"><span class="brand-icon">+</span><span><strong>إدارة المرضى</strong><small>نظام العيادة الطبي</small></span></a>
+        <nav class="nav-links"><a href="index.html">الرئيسية</a><a href="patients.html">المرضى</a><a href="search.html">البحث</a><a href="appointments.html">المواعيد</a><a class="active" href="doctors.html">الأطباء</a><a href="records.html">السجلات الطبية</a><a href="reports.html">التقارير</a><a href="login.html">تسجيل الدخول</a></nav>
+      </aside>
+      <div class="content-area">
+        <header class="topbar"><button class="menu-toggle" type="button" data-toggle-sidebar aria-label="فتح القائمة">☰</button><div><p>الفريق الطبي</p><h1>الأطباء</h1></div></header>
+        <main class="page-content split-page">
+          <section class="card">
+            <div class="section-title">
+              <h2 id="doctorFormTitle">إضافة طبيب</h2>
+              <button class="link-button" type="button" id="resetDoctorFormBtn">تفريغ النموذج</button>
+            </div>
+            <form id="doctorForm" class="patient-form">
+              <input type="hidden" id="doctorId">
+              <label>اسم الطبيب<input id="doctorName" type="text" placeholder="اسم الطبيب" required></label>
+              <label>التخصص<input id="doctorSpecialty" type="text" placeholder="باطنة، أطفال، قلب..." required></label>
+              <label>الهاتف<input id="doctorPhone" type="tel" placeholder="01000000000" required></label>
+              <label>أيام العمل<input id="doctorSchedule" type="text" placeholder="السبت - الثلاثاء" required></label>
+              <button class="btn btn-primary full" type="submit">حفظ الطبيب</button>
+            </form>
+          </section>
+          <section>
+            <div class="section-title">
+              <h2>الأطباء المسجلون</h2>
+              <span id="doctorsCountLabel">0 طبيب</span>
+            </div>
+            <div class="cards-grid doctors-list" id="doctorsGrid"></div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
